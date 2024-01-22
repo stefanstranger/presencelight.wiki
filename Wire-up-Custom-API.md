@@ -87,7 +87,7 @@ In PresenceLight Custom API setting you need to enter the following information:
 
 | Method | Uri            | Body |
 |--------|----------------|------|
-| POST   | http://homeassistant.local:8123/api/webhook/<enter webhook id> |    {   "presence_status":"Away" }  |
+| POST   | http://homeassistant.local:8123/api/webhook/webhook_id |    {   "presence_status":"Away" }  |
 
 
 
