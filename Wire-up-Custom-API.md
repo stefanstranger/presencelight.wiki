@@ -10,4 +10,14 @@ To connect PresenceLight to a custom API:
 Configure the web service (e.g. created the applets in IFTTT)
 Enter the corresponding API method and URI against each presence state.
 
-   ![Configured](https://github.com/isaacrlevin/PresenceLight/raw/main/static/customApi.png)
+   ![Configured](./images/CustomAPI.png)
+   
+  
+The Custom API REST API calls also support providing a json formatted body to the endpoints (Uri) of Custom API.
+
+You can use the following variables in your JSON body:
+- {{availability}}
+- {{activity}}
+
+If you use above variables in the JSON body they will be replaced with the availability and/or activity values of your Microsoft Teams status.
+
